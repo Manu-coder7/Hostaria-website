@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact & Bookings | Hostaria</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+    </a><img src="images/hostaria.png" alt="Hostaria logo"></a>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="gallery.html">Gallery</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="events.html">Events</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Bookings</a>
+        </li>
+      <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="menu.html" id="menuDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Menu</a>
+          <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end" aria-labelledby="menuDropdown">
+           <li>
+              <a class="dropdown-item" href="menu.html#starters">Starters</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="menu.html#fish">Meat/Fish</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="menu.html#pasta">Pasta</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="menu.html#pizza">Pizza</a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main class="pt-5">
+
+<section class="container py-5">
+  <div class="text-center mb-5">
+    <h1 class="display-5 fw-bold">Contact & Bookings</h1>
+    <p class="lead text-secondary">Contact Hostaria for enquiries and booking requests.</p>
+  </div>
+  <div class="row g-4">
+    <div class="col-md-5">
+      <div class="bg-white rounded shadow-sm p-4 h-100">
+        <h2 class="h4">Contact Details</h2>
+        <p class="mb-2">
+          <strong>Telephone:</strong>
+          <br>
+          <a href="tel:+265888282828">+265 888 28 28 28</a>
+        </p>
+        <p class="mb-2">
+          <strong>Email:</strong>
+          <br>
+          <a href="mailto:hostariamw@gmail.com">hostariamw@gmail.com</a>
+        </p>
+        <img src="images/hostaria_entrance.jpg" class="img-fluid rounded" alt="Hostaria exterior">
+      </div>
+    </div>
+    <div class="col-md-7">
+      <div class="bg-white rounded shadow-sm p-4">
+        <h2 class="h4">Booking Enquiry</h2>
+        <p class="text-secondary">Opening Hour 12:00 PM - 2:00 PM, 6:00 PM - 9:00 PM.</p>
+        <form action="#" method="get">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="fullName" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="fullName" placeholder="Your name" required>
+            </div>
+            <div class="col-md-6">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+            </div>
+            <div class="col-md-6">
+              <label for="date" class="form-label">Preferred Date</label>
+              <input type="date" class="form-control" id="date">
+            </div>
+            <div class="col-md-6">
+              <label for="guests" class="form-label">Number of Guests</label>
+              <select class="form-select" id="guests">
+                <option selected>Select guests</option>
+                <option>1-2</option>
+                <option>3-5</option>
+                <option>6-10</option>
+                <option>More than 10</option>
+              </select>
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea class="form-control" id="message" rows="4" placeholder="Tell us about your booking or event">
+                  </textarea>
+                </div>
+                <div class="col-12 text-center">
+                  <button type="submit" class="btn btn-dark">Send Enquiry</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+</main>
+<!-- FOOTER -->
+<footer class="container-fluid bg-dark text-white text-center py-5 position-relative">
+
+  <!-- Restaurant logo -->
+  <div class="mb-5">
+    <img src="images/hostaria.png" alt="Hostaria logo" class="img-fluid">
+  </div>
+
+  <!-- Location -->
+  <div class="mb-4">
+
+    <p class="fs-5">
+      Sharpe Rd, Namiwawa, Blantyre.
+    </p>
+  </div>
+
+  <!-- Contact details -->
+  <div class="mb-5">
+    <p class="text-white fs-5 fw-semibold mb-2">
+      Call: <a href="tel:+265 888 28 28 28" class="text-white">+265 888 28 28 28</a>
+    </p>
+
+    <p class="text-white fs-5 fw-semibold mb-0">
+      Email: <a href="mailto:hostariamw@gmail.com" class="text-white">hostariamw@gmail.com</a>
+    </p>
+  </div>
+
+  <!-- Social media -->
+   <div class="social-icons d-flex justify-content-center gap-4">
+    <a href="https://www.facebook.com/hostariaMW/" class="social-link text-white" aria-label="Facebook">
+        <i class="bi bi-facebook"></i>
+      </a>
+      <a href="https://www.instagram.com/hostariarestaurant/" class="social-link text-white" aria-label="Facebook">
+        <i class="bi bi-instagram"></i>
+      </a>
+   </div>
+  </div>
+
+  <!-- Divider -->
+  <div class="container">
+    <hr class="border-light opacity-50">
+  </div>
+
+  <!-- Copyright -->
+  <p class="text-secondary mt-5 mb-0">
+    <span class="text-white">Hostaria</span>
+    <span class="text-white"> | Restaurant © Powered by EM.</span>
+  </p>
+
+</footer>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</body>
+</html>
